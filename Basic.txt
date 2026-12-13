@@ -1,1 +1,1 @@
-"Welcome."
+"Welcome. Create a new branch."
